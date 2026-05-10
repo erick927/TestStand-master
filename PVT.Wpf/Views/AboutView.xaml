@@ -1,0 +1,23 @@
+<Window x:Class="PVT.Wpf.Views.AboutView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="关于" Height="300" Width="400"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource PrimaryBackground}">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="PVT 测试集成平台" FontSize="24" FontWeight="Bold"
+                       Foreground="{StaticResource AccentBrush}" HorizontalAlignment="Center"/>
+            <TextBlock Text="{Binding Version, StringFormat='版本: {0}'}" FontSize="14"
+                       Foreground="{StaticResource SecondaryForeground}"
+                       HorizontalAlignment="Center" Margin="0,12,0,4"/>
+            <TextBlock Text="{Binding Copyright}" FontSize="12"
+                       Foreground="{StaticResource SecondaryForeground}"
+                       HorizontalAlignment="Center"/>
+            <TextBlock Text="基于 WPF + MVVM 架构重建" FontSize="12"
+                       Foreground="{StaticResource SecondaryForeground}"
+                       HorizontalAlignment="Center" Margin="0,16,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

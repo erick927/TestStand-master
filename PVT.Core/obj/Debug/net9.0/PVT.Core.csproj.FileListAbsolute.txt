@@ -1,0 +1,12 @@
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.csproj.AssemblyReference.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.AssemblyInfoInputs.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.AssemblyInfo.cs
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.csproj.CoreCompileInputs.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\bin\Debug\net9.0\PVT.Core.deps.json
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\bin\Debug\net9.0\PVT.Core.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\bin\Debug\net9.0\PVT.Core.pdb
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\refint\PVT.Core.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\PVT.Core.pdb
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Core\obj\Debug\net9.0\ref\PVT.Core.dll

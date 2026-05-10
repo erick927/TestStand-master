@@ -1,0 +1,83 @@
+<Window x:Class="PVT.Wpf.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="PVT 测试集成平台" Height="720" Width="1280"
+        WindowStartupLocation="CenterScreen" MinHeight="600" MinWidth="1024"
+        Background="{StaticResource PrimaryBackground}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+
+        <!-- Sidebar -->
+        <Border Grid.Column="0" Grid.RowSpan="3" Background="{StaticResource SidebarBackground}">
+            <StackPanel VerticalAlignment="Top" Margin="0,16,0,0">
+                <TextBlock Text="PVT 平台" FontSize="18" FontWeight="Bold"
+                           Foreground="{StaticResource SidebarForeground}"
+                           HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <Button Content="工位总览" Command="{Binding NavigateToCommand}" CommandParameter="StationOverview"
+                        Style="{StaticResource SidebarButton}"/>
+                <Button Content="程序管理" Command="{Binding NavigateToCommand}" CommandParameter="ProgramDetail"
+                        Style="{StaticResource SidebarButton}"/>
+                <Button Content="工位配置" Command="{Binding NavigateToCommand}" CommandParameter="StationConfig"
+                        Style="{StaticResource SidebarButton}"/>
+                <Button Content="权限管理" Command="{Binding NavigateToCommand}" CommandParameter="AccountPermission"
+                        Style="{StaticResource SidebarButton}"/>
+                <Button Content="关于" Command="{Binding NavigateToCommand}" CommandParameter="About"
+                        Style="{StaticResource SidebarButton}"/>
+
+                <Separator Background="#444" Height="1" Margin="12,16"/>
+
+                <Button Content="{Binding IsDarkTheme, Converter={StaticResource ThemeButtonTextConverter}}"
+                        Command="{Binding ToggleThemeCommand}" Style="{StaticResource SidebarButton}"/>
+                <Button Content="退出登录" Command="{Binding LogoutCommand}"
+                        Style="{StaticResource SidebarButton}" Foreground="#E06C6C"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Header -->
+        <Border Grid.Column="1" Grid.Row="0" Background="{StaticResource HeaderBackground}"
+                Padding="16,0">
+            <Grid>
+                <TextBlock Text="{Binding UserName, StringFormat='用户: {0}'}"
+                           Foreground="{StaticResource HeaderForeground}" FontSize="14"
+                           VerticalAlignment="Center" HorizontalAlignment="Left"/>
+                <TextBlock Text="{Binding CurrentPage}" FontSize="16" FontWeight="Bold"
+                           Foreground="{StaticResource HeaderForeground}"
+                           VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            </Grid>
+        </Border>
+
+        <!-- Main Content Area -->
+        <Border Grid.Column="1" Grid.Row="1" Background="{StaticResource SecondaryBackground}"
+                Margin="8" CornerRadius="4">
+            <ContentControl Content="{Binding CurrentView}" />
+        </Border>
+
+        <!-- Footer -->
+        <Border Grid.Column="1" Grid.Row="2" Background="{StaticResource FooterBackground}" Padding="16,0">
+            <Grid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <TextBlock Text="{Binding StringFormat='MQTT: {0}', Path=IsMqttConnected}"
+                               Foreground="{StaticResource SecondaryForeground}" FontSize="11" Margin="0,0,15,0"/>
+                    <TextBlock Text="{Binding StringFormat='总数: {0}', Path=TotalTestCount}"
+                               Foreground="{StaticResource SecondaryForeground}" FontSize="11" Margin="0,0,15,0"/>
+                    <TextBlock Text="{Binding StringFormat='不合格: {0}', Path=TotalFailCount}"
+                               Foreground="{StaticResource SecondaryForeground}" FontSize="11" Margin="0,0,15,0"/>
+                    <TextBlock Text="{Binding StringFormat='合格率: {0:F1}%', Path=PassRate}"
+                               Foreground="{StaticResource SecondaryForeground}" FontSize="11"/>
+                </StackPanel>
+                <TextBlock Text="PVT v3.0" HorizontalAlignment="Right" VerticalAlignment="Center"
+                           Foreground="{StaticResource SecondaryForeground}" FontSize="11"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

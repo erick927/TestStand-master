@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\viewmodels\\programdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\viewmodels\\programdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\programdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\programdetailview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\programeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\programeditorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\retestreasonview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\retestreasonview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\singlestationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\singlestationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\stationconfigview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\stationconfigview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\stationoverviewview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\stationoverviewview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\stepeditview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\stepeditview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\viewmodels\\programeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\viewmodels\\programeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\viewmodels\\retestreasonviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\viewmodels\\retestreasonviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|d:\\\u5B66\u4E60\\c# \u5B66\u4E60\u8DEF\u7EBF\\wpf\\\u4EE3\u7801\\pvt\\pvt\\wpf\\pvt.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4265FB-A754-4321-AAD5-A381FE127560}|PVT.Wpf\\PVT.Wpf.csproj|solutionrelative:pvt.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProgramDetailViewModel.cs",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ProgramDetailViewModel.cs",
+              "RelativeDocumentMoniker": "PVT.Wpf\\ViewModels\\ProgramDetailViewModel.cs",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ProgramDetailViewModel.cs",
+              "RelativeToolTip": "PVT.Wpf\\ViewModels\\ProgramDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:30:03.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SingleStationView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\SingleStationView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\SingleStationView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\SingleStationView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\SingleStationView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:27:25.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReTestReasonView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ReTestReasonView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\ReTestReasonView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ReTestReasonView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\ReTestReasonView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:27:23.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgramEditorView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ProgramEditorView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\ProgramEditorView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ProgramEditorView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\ProgramEditorView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:19:31.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProgramDetailView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ProgramDetailView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\ProgramDetailView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\ProgramDetailView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\ProgramDetailView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:28:57.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StationConfigView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StationConfigView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\StationConfigView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StationConfigView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\StationConfigView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:27:31.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StationOverviewView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StationOverviewView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\StationOverviewView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StationOverviewView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\StationOverviewView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:27:33.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StepEditView.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StepEditView.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\StepEditView.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\StepEditView.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\StepEditView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T12:45:53.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:10:31.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PVT.Wpf\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "PVT.Wpf\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T13:28:58.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProgramEditorViewModel.cs",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ProgramEditorViewModel.cs",
+              "RelativeDocumentMoniker": "PVT.Wpf\\ViewModels\\ProgramEditorViewModel.cs",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ProgramEditorViewModel.cs",
+              "RelativeToolTip": "PVT.Wpf\\ViewModels\\ProgramEditorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:19:29.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReTestReasonViewModel.cs",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ReTestReasonViewModel.cs",
+              "RelativeDocumentMoniker": "PVT.Wpf\\ViewModels\\ReTestReasonViewModel.cs",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\ReTestReasonViewModel.cs",
+              "RelativeToolTip": "PVT.Wpf\\ViewModels\\ReTestReasonViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:19:28.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "PVT.Wpf\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "PVT.Wpf\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:10:36.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PVT.Wpf\\App.xaml.cs",
+              "ToolTip": "D:\\\u5B66\u4E60\\C# \u5B66\u4E60\u8DEF\u7EBF\\WPF\\\u4EE3\u7801\\PVT\\PVT\\WPF\\PVT.Wpf\\App.xaml.cs",
+              "RelativeToolTip": "PVT.Wpf\\App.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:46:44.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

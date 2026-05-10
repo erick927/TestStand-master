@@ -1,0 +1,40 @@
+<Window x:Class="PVT.Wpf.Views.ReTestReasonView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="复测原因" Height="360" Width="420"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource PrimaryBackground}">
+
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="{Binding Sn, StringFormat='产品SN: {0}'}"
+                   FontSize="14" FontWeight="Bold" Foreground="{StaticResource PrimaryForeground}"
+                   Margin="0,0,0,12"/>
+
+        <TextBlock Grid.Row="1" Text="选择或输入复测原因:" FontSize="13"
+                   Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,8"/>
+
+        <ListBox Grid.Row="2" ItemsSource="{Binding CommonReasons}" SelectedItem="{Binding Reason}"
+                 MaxHeight="100" Margin="0,0,0,8"/>
+
+        <StackPanel Grid.Row="3">
+            <TextBlock Text="自定义原因:" Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,4"/>
+            <TextBox Text="{Binding Reason, UpdateSourceTrigger=PropertyChanged}" Height="60"
+                     TextWrapping="Wrap" AcceptsReturn="True"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="取消" Command="{Binding CancelCommand}"
+                    Style="{StaticResource ToolbarButton}" Width="80" Margin="0,0,10,0"/>
+            <Button Content="确认复测" Command="{Binding ConfirmCommand}"
+                    Style="{StaticResource PrimaryButton}" Width="100"/>
+        </StackPanel>
+    </Grid>
+</Window>

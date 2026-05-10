@@ -1,0 +1,62 @@
+<UserControl x:Class="PVT.Wpf.Views.AccountPermissionView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PrimaryBackground}">
+
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="{StaticResource CardBackground}" CornerRadius="4"
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" Margin="0,0,6,0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="用户列表" FontSize="14" FontWeight="SemiBold"
+                           Foreground="{StaticResource PrimaryForeground}" Margin="8"/>
+                <ListBox Grid.Row="1" ItemsSource="{Binding Users}"
+                         SelectedItem="{Binding SelectedUser}" Margin="4">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Text="{Binding UserName}" FontSize="13"/>
+                                <TextBlock Text="{Binding UserLevel, StringFormat='等级: {0}'}"
+                                           FontSize="11" Foreground="{StaticResource SecondaryForeground}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <Border Grid.Column="1" Background="{StaticResource CardBackground}" CornerRadius="4"
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" Padding="12">
+            <StackPanel>
+                <TextBlock Text="添加用户" FontSize="14" FontWeight="SemiBold"
+                           Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,12"/>
+
+                <TextBlock Text="用户名" Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,4"/>
+                <TextBox Text="{Binding NewUsername}" Height="32" Margin="0,0,0,10"/>
+
+                <TextBlock Text="密码" Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,4"/>
+                <PasswordBox x:Name="NewPasswordBox" Height="32" Margin="0,0,0,10"/>
+
+                <TextBlock Text="用户等级" Foreground="{StaticResource PrimaryForeground}" Margin="0,0,0,4"/>
+                <ComboBox SelectedIndex="{Binding NewUserLevel}" Height="32">
+                    <ComboBoxItem Content="管理员 (0)"/>
+                    <ComboBoxItem Content="编写人员 (1)"/>
+                    <ComboBoxItem Content="操作人员 (2)"/>
+                </ComboBox>
+
+                <Button Content="添加用户" Command="{Binding AddUserCommand}"
+                        Style="{StaticResource PrimaryButton}" Margin="0,16,0,0" Height="36"/>
+                <Button Content="保存修改" Command="{Binding SaveChangesCommand}"
+                        Style="{StaticResource PrimaryButton}" Margin="0,8,0,0" Height="36"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

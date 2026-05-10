@@ -1,0 +1,20 @@
+﻿PVT.Wpf
+1.0.0.0
+
+winexe
+C#
+.cs
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Wpf\obj\Debug\net9.0-windows\
+PVT.Wpf
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Wpf\App.xaml
+15-1049719355
+
+371002835756
+245-1572865000
+Styles\Controls.xaml;Styles\DarkTheme.xaml;Styles\LightTheme.xaml;Styles\Themes.xaml;Views\AboutView.xaml;Views\AccountPermissionView.xaml;Views\LoginWindow.xaml;Views\MainWindow.xaml;Views\ProgramDetailView.xaml;Views\ProgramEditorView.xaml;Views\ReTestReasonView.xaml;Views\SingleStationView.xaml;Views\StationConfigView.xaml;Views\StationOverviewView.xaml;Views\StepEditView.xaml;
+
+False
+

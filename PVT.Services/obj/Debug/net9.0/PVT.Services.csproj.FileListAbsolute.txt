@@ -1,0 +1,15 @@
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\bin\Debug\net9.0\PVT.Services.deps.json
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\bin\Debug\net9.0\PVT.Services.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\bin\Debug\net9.0\PVT.Services.pdb
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\bin\Debug\net9.0\PVT.Core.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\bin\Debug\net9.0\PVT.Core.pdb
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.csproj.AssemblyReference.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.AssemblyInfoInputs.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.AssemblyInfo.cs
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.csproj.CoreCompileInputs.cache
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Serv.C9562CF1.Up2Date
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\refint\PVT.Services.dll
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\PVT.Services.pdb
+D:\学习\C# 学习路线\WPF\代码\PVT\PVT\WPF\PVT.Services\obj\Debug\net9.0\ref\PVT.Services.dll
